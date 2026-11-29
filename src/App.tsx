@@ -15,7 +15,6 @@ import { DashboardOverview } from './components/DashboardOverview';
 import { CatalogView } from './components/CatalogView';
 import { MembersView } from './components/MembersView';
 import { TransactionsView } from './components/TransactionsView';
-import { ReportsView } from './components/ReportsView';
 import { IssueLoanModal } from './components/IssueLoanModal';
 import { AddBookModal } from './components/AddBookModal';
 import { AddMemberModal } from './components/AddMemberModal';
@@ -188,14 +187,6 @@ export function App() {
               transactions={transactions}
               onMarkReturned={handleMarkReturned}
               onOpenIssueLoan={() => handleOpenIssueLoan(null)}
-            />
-          )}
-
-          {activeView === 'reports' && (
-            <ReportsView
-              books={books}
-              members={members}
-              transactions={transactions}
             />
           )}
         </main>

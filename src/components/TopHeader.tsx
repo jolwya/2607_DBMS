@@ -13,7 +13,6 @@ const VIEW_TITLES: Record<NavView, string> = {
   books: 'Book Catalog',
   members: 'Members Directory',
   transactions: 'Transactions',
-  reports: 'Reports',
 };
 
 export function TopHeader({

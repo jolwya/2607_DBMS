@@ -1,5 +1,4 @@
 import {
-  BarChart3,
   BookOpen,
   LayoutDashboard,
   LogOut,
@@ -19,7 +18,6 @@ const NAV_ITEMS: { id: NavView; label: string; icon: typeof LayoutDashboard }[] 
   { id: 'books', label: 'Book Catalog', icon: BookOpen },
   { id: 'members', label: 'Members Directory', icon: Users },
   { id: 'transactions', label: 'Transactions', icon: Repeat },
-  { id: 'reports', label: 'Reports', icon: BarChart3 },
 ];
 
 export function Sidebar({

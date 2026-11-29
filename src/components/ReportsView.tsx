@@ -94,6 +94,7 @@ export function ReportsView({ books, members, transactions }: ReportsViewProps) 
                 <th>TXN ID</th>
                 <th>Book ID</th>
                 <th>Book Title</th>
+                <th>Author</th>
                 <th>Loan Date</th>
                 <th>Due Date</th>
                 <th>Return Date</th>
@@ -103,7 +104,7 @@ export function ReportsView({ books, members, transactions }: ReportsViewProps) 
             <tbody>
               {memberHistory.length === 0 ? (
                 <tr>
-                  <td colSpan={7} style={{ textAlign: 'center', padding: 24, color: 'var(--text-muted)' }}>
+                  <td colSpan={8} style={{ textAlign: 'center', padding: 24, color: 'var(--text-muted)' }}>
                     This member has no borrowing history yet.
                   </td>
                 </tr>
@@ -118,6 +119,9 @@ export function ReportsView({ books, members, transactions }: ReportsViewProps) 
                       </td>
                       <td className="mono">{txn.book_id}</td>
                       <td style={{ fontWeight: 600 }}>{book?.title ?? txn.book_id}</td>
+                      <td style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                        {book?.author ?? '—'}
+                      </td>
                       <td className="mono">{txn.loan_date}</td>
                       <td className="mono">{txn.due_date}</td>
                       <td className="mono">{txn.return_date ?? '—'}</td>

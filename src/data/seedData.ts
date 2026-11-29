@@ -45,7 +45,7 @@ export const INITIAL_BOOKS: Book[] = [
     genre: 'Web Development & Java',
     format_type: 'Print',
     publication_date: '2008-04-29',
-    available_copies: 3,
+    available_copies: 2,
   },
   {
     book_id: '0003',
@@ -105,7 +105,7 @@ export const INITIAL_BOOKS: Book[] = [
     genre: 'Database Management',
     format_type: 'Print',
     publication_date: '2019-11-18',
-    available_copies: 2,
+    available_copies: 1,
   },
   {
     book_id: '0009',
@@ -135,7 +135,7 @@ export const INITIAL_BOOKS: Book[] = [
     genre: 'Theoretical Computer Science',
     format_type: 'Print',
     publication_date: '2014-01-01',
-    available_copies: 1,
+    available_copies: 0,
   },
   {
     book_id: '0012',
@@ -165,7 +165,7 @@ export const INITIAL_BOOKS: Book[] = [
     genre: 'Algorithms & Data Structures',
     format_type: 'Digital',
     publication_date: '2021-06-29',
-    available_copies: 1,
+    available_copies: 0,
   },
   {
     book_id: '0015',
@@ -205,7 +205,7 @@ export const INITIAL_BOOKS: Book[] = [
     genre: 'Mathematics',
     format_type: 'Digital',
     publication_date: '2024-09-26',
-    available_copies: 1,
+    available_copies: 0,
   },
   {
     book_id: '0019',
@@ -247,7 +247,7 @@ export const INITIAL_TRANSACTIONS: Transaction[] = [
   { transaction_id: 1, book_id: '0001', member_id: 'S-0001', loan_date: '2026-10-01', due_date: '2026-10-15', return_date: '2026-10-12' },
   { transaction_id: 2, book_id: '0004', member_id: 'S-0002', loan_date: '2026-10-03', due_date: '2026-10-17', return_date: '2026-10-16' },
   { transaction_id: 3, book_id: '0007', member_id: 'S-0003', loan_date: '2026-10-05', due_date: '2026-10-19', return_date: '2026-10-21' },
-  { transaction_id: 4, book_id: '0010', member_id: 'F-0001', loan_date: '2026-10-10', due_date: '2026-11-10', return_date: '2026-11-02' },
+  { transaction_id: 4, book_id: '0010', member_id: 'F-0001', loan_date: '2026-10-10', due_date: '2026-11-09', return_date: '2026-11-02' },
   { transaction_id: 5, book_id: '0012', member_id: 'S-0004', loan_date: '2026-10-14', due_date: '2026-10-28', return_date: '2026-10-28' },
   { transaction_id: 6, book_id: '0005', member_id: 'S-0005', loan_date: '2026-10-20', due_date: '2026-11-03', return_date: '2026-11-01' },
   { transaction_id: 7, book_id: '0016', member_id: 'F-0002', loan_date: '2026-11-01', due_date: '2026-12-01', return_date: '2026-11-18' },

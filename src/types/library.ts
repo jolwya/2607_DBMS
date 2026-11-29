@@ -44,5 +44,4 @@ export type NavView =
   | 'dashboard'
   | 'books'
   | 'members'
-  | 'transactions'
-  | 'reports';
+  | 'transactions';
