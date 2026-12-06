@@ -54,7 +54,7 @@ export const INITIAL_BOOKS: Book[] = [
     isbn: '9780596522261',
     genre: 'Web Development & Java',
     format_type: 'Digital',
-    publication_date: '2008-01-01',
+    publication_date: '2008-03-25',
     available_copies: 1,
   },
   {
