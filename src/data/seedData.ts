@@ -49,7 +49,7 @@ export const INITIAL_BOOKS: Book[] = [
   },
   {
     book_id: '0003',
-    title: 'Head First Servlets and JSP 3rd Edition',
+    title: 'Head First Servlets and JSP 2nd Edition',
     author: 'Bert Bates, Kathy Sierra, Bryan Basham',
     isbn: '9780596522261',
     genre: 'Web Development & Java',
